@@ -29,7 +29,7 @@ spring:
     nacos:
       # Nacos 服务器地址（Config 和 Discovery 共用）
       discovery:
-        server-addr: 127.0.0.1:8848
+        server-addr: 192.168.189.130:8848
         # Nacos 认证信息（如果开启了认证）
         username: nacos
         password: nacos
